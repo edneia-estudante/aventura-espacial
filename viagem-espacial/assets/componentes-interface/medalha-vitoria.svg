@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF0C2" />
+      <stop offset="50%" stop-color="#FFD580" />
+      <stop offset="100%" stop-color="#D99B26" />
+    </linearGradient>
+  </defs>
+  
+  <path d="M 52 12 L 66 52 H 94 L 108 12 Z" fill="#4169A8" stroke="#172B55" stroke-width="3" stroke-linejoin="round" />
+  <path d="M 66 12 L 74 52 H 86 L 94 12 Z" fill="#80DCC3" />
+  
+  <circle cx="80" cy="52" r="8" fill="none" stroke="#FFD580" stroke-width="4" />
+  
+  <circle cx="80" cy="102" r="46" fill="url(#goldGrad)" stroke="#B87D14" stroke-width="4" />
+  <circle cx="80" cy="102" r="37" fill="none" stroke="#FFF4D4" stroke-width="2.5" stroke-dasharray="6 4" />
+  
+  <ellipse cx="80" cy="102" rx="30" ry="11" transform="rotate(-22 80 102)" fill="none" stroke="#4169A8" stroke-width="2.5" opacity="0.65" />
+  
+  <polygon points="80,76 87,92 104,94 91,105 95,122 80,113 65,122 69,105 56,94 73,92" fill="#FFF7DF" stroke="#C98A18" stroke-width="2" stroke-linejoin="round" />
+</svg>

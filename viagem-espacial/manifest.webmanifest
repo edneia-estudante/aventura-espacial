@@ -1,0 +1,13 @@
+{
+  "id": "./",
+  "name": "Aventura Espacial",
+  "short_name": "Aventura Espacial",
+  "description": "Jogo pedagógico de Matemática para o 3º ano do Ensino Fundamental",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#071638",
+  "theme_color": "#071b49",
+  "icons": [{ "src": "icone.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
