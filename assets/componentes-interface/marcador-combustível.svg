@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 170" width="300" height="170">
+  
+  <path d="M 14 150 A 136 136 0 0 1 286 150 L 286 156 A 10 10 0 0 1 276 166 L 24 166 A 10 10 0 0 1 14 156 Z" fill="#4169A8" stroke="#A5D8F3" stroke-width="3" />
+  
+  <path d="M 26 148 A 124 124 0 0 1 274 148 L 26 148 Z" fill="#172B55" />
+  
+  
+  
+  <path id="setor-1" d="M 38 144 A 112 112 0 0 1 59.4 78.2 L 88.5 99.3 A 76 76 0 0 0 74 144 Z" fill="#2A406C" stroke="#172B55" stroke-width="3" />
+  
+  <path id="setor-2" d="M 59.4 78.2 A 112 112 0 0 1 115.4 37.5 L 126.5 71.7 A 76 76 0 0 0 88.5 99.3 Z" fill="#2A406C" stroke="#172B55" stroke-width="3" />
+  
+  <path id="setor-3" d="M 115.4 37.5 A 112 112 0 0 1 184.6 37.5 L 173.5 71.7 A 76 76 0 0 0 126.5 71.7 Z" fill="#2A406C" stroke="#172B55" stroke-width="3" />
+  
+  <path id="setor-4" d="M 184.6 37.5 A 112 112 0 0 1 240.6 78.2 L 211.5 99.3 A 76 76 0 0 0 173.5 71.7 Z" fill="#2A406C" stroke="#172B55" stroke-width="3" />
+  
+  <path id="setor-5" d="M 240.6 78.2 A 112 112 0 0 1 262 144 L 226 144 A 76 76 0 0 0 211.5 99.3 Z" fill="#2A406C" stroke="#172B55" stroke-width="3" />
+
+  
+  <path d="M 80 148 A 70 70 0 0 1 220 148 Z" fill="#112142" stroke="#4169A8" stroke-width="2" />
+  
+  <circle cx="48" cy="156" r="5" fill="#F29B88" />
+  <circle cx="252" cy="156" r="5" fill="#80DCC3" />
+</svg>

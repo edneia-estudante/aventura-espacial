@@ -1,0 +1,574 @@
+{
+  "storyPages": [
+    {
+      "image": "narrativa-1",
+      "text": "Vocês são jovens cadetes da Academia Estelar, enviados para explorar o planeta Marte."
+    },
+    {
+      "image": "narrativa-2",
+      "text": "Durante a viagem, um campo magnético misterioso desvia a nave, deixando a tripulação presa em uma enorme nebulosa."
+    },
+    {
+      "image": "narrativa-3",
+      "text": "Agora vocês têm que encarar altos desafios para consertar a nave, escapar da nebulosa e continuar a missão."
+    },
+    {
+      "image": "narrativa-4",
+      "text": "Quando a nave é sugada pelo campo magnético, a central de energia é danificada. É preciso consertá-la, descobrindo qual das operações abaixo tem como resultado o número mostrado."
+    },
+    {
+      "image": "narrativa-5",
+      "text": "O mapa estelar foi danificado pelo campo magnético. É preciso reconstruí-lo, encontrando as estrelas perdidas."
+    },
+    {
+      "image": "narrativa-6",
+      "text": "O tanque de combustível foi avariado. É preciso acertar as operações que recuperam o combustível, deixando o tanque 100% cheio."
+    },
+    {
+      "image": "narrativa-7",
+      "text": "A saída da nebulosa aparece, através de um portal misterioso que está trancado por códigos numéricos. Resolva os enigmas, junte as pistas e descubra o código."
+    }
+  ],
+  "quiz": {
+    "facil": {
+      "1": [
+        [
+          "8",
+          [
+            "4 + 4",
+            "6 + 3",
+            "5 + 1",
+            "8 + 2"
+          ],
+          0
+        ],
+        [
+          "10",
+          [
+            "4 + 5",
+            "6 + 2",
+            "5 + 3",
+            "8 + 2"
+          ],
+          3
+        ],
+        [
+          "6",
+          [
+            "4 + 5",
+            "6 + 3",
+            "5 + 1",
+            "8 + 1"
+          ],
+          2
+        ],
+        [
+          "5",
+          [
+            "2 + 4",
+            "4 + 3",
+            "3 + 2",
+            "5 + 1"
+          ],
+          2
+        ],
+        [
+          "9",
+          [
+            "7 + 1",
+            "1 + 8",
+            "3 + 3",
+            "6 + 2"
+          ],
+          1
+        ]
+      ],
+      "2": [
+        [
+          "sol",
+          [
+            "D1",
+            "E3",
+            "C2",
+            "E4"
+          ],
+          3,
+          "Qual é a posição do sol?",
+          "sun",
+          "E4"
+        ],
+        [
+          "estrela",
+          [
+            "A1",
+            "D5",
+            "B2",
+            "C3"
+          ],
+          2,
+          "Qual é a localização da estrela?",
+          "star",
+          "B2"
+        ],
+        [
+          "cometa",
+          [
+            "A4",
+            "D5",
+            "B4",
+            "C2"
+          ],
+          0,
+          "Onde está o cometa?",
+          "asteroid",
+          "A4"
+        ],
+        [
+          "astronauta",
+          [
+            "C1",
+            "B3",
+            "E2",
+            "D4"
+          ],
+          1,
+          "Qual é a posição do astronauta?",
+          "astronaut",
+          "B3"
+        ],
+        [
+          "lua",
+          [
+            "A5",
+            "C4",
+            "D2",
+            "E1"
+          ],
+          3,
+          "Onde está a lua?",
+          "moon",
+          "E1"
+        ]
+      ],
+      "3": [
+        [
+          "",
+          [
+            "50 + 50",
+            "55 + 55",
+            "60 + 60",
+            "70 + 40"
+          ],
+          0
+        ],
+        [
+          "",
+          [
+            "40 + 50",
+            "60 + 35",
+            "70 + 30",
+            "50 + 45"
+          ],
+          2
+        ],
+        [
+          "",
+          [
+            "80 + 10",
+            "70 + 70",
+            "30 + 80",
+            "90 + 10"
+          ],
+          3
+        ],
+        [
+          "",
+          [
+            "90 + 1",
+            "50 + 60",
+            "70 + 50",
+            "80 + 20"
+          ],
+          1
+        ],
+        [
+          "",
+          [
+            "20 + 20",
+            "30 + 30",
+            "40 + 40",
+            "50 + 50"
+          ],
+          2
+        ]
+      ],
+      "clues": [
+        "Qual é o número par: 2 ou 3?",
+        "Qual é o número ímpar: 5 ou 6?",
+        "Qual é o número que vem depois do 8?",
+        "Qual é o número que vem antes do 7."
+      ],
+      "code": "2596"
+    },
+    "medio": {
+      "1": [
+        [
+          "9",
+          [
+            "4 + 5",
+            "6 + 2",
+            "5 + 3",
+            "8 + 0"
+          ],
+          0
+        ],
+        [
+          "10",
+          [
+            "4 + 5",
+            "6 + 2",
+            "5 + 3",
+            "8 + 2"
+          ],
+          3
+        ],
+        [
+          "8",
+          [
+            "4 + 5",
+            "6 + 3",
+            "5 + 3",
+            "8 + 1"
+          ],
+          2
+        ],
+        [
+          "14",
+          [
+            "6 + 5",
+            "6 + 3",
+            "7 + 7",
+            "8 + 0"
+          ],
+          2
+        ],
+        [
+          "15",
+          [
+            "9 + 5",
+            "7 + 8",
+            "6 + 8",
+            "8 + 7"
+          ],
+          3
+        ]
+      ],
+      "2": [
+        [
+          "estrela",
+          [
+            "SOL",
+            "LUA",
+            "ASTEROIDE",
+            "ESTRELA"
+          ],
+          3,
+          "Se o astronauta andar 3 casas para cima e 2 casas para a esquerda, ele vai ficar na mesma posição do(a):",
+          "sun",
+          "E3"
+        ],
+        [
+          "estrela-alfa",
+          [
+            "A1",
+            "D5",
+            "B2",
+            "C3"
+          ],
+          0,
+          "Qual é a localização da estrela-alfa?",
+          "star",
+          "A1"
+        ],
+        [
+          "cometa",
+          [
+            "A4",
+            "D5",
+            "B4",
+            "C2"
+          ],
+          2,
+          "Onde está o cometa?",
+          "asteroid",
+          "B4"
+        ],
+        [
+          "astronauta",
+          [
+            "C2",
+            "E3",
+            "C2",
+            "E4"
+          ],
+          1,
+          "Em qual posição está o astronauta?",
+          "astronaut",
+          "E3"
+        ],
+        [
+          "lua",
+          [
+            "A5",
+            "C4",
+            "D2",
+            "E1"
+          ],
+          2,
+          "Qual é a posição da lua?",
+          "moon",
+          "D2"
+        ]
+      ],
+      "3": [
+        [
+          "",
+          [
+            "55 + 45",
+            "55 + 55",
+            "45 + 45",
+            "60 + 45"
+          ],
+          0
+        ],
+        [
+          "",
+          [
+            "45 + 50",
+            "60 + 35",
+            "25 + 75",
+            "50 + 45"
+          ],
+          2
+        ],
+        [
+          "",
+          [
+            "78 + 21",
+            "77 + 34",
+            "33 + 77",
+            "65 + 35"
+          ],
+          3
+        ],
+        [
+          "",
+          [
+            "98 + 1",
+            "95 + 6",
+            "84 + 26",
+            "94 + 6"
+          ],
+          3
+        ],
+        [
+          "",
+          [
+            "45 + 55",
+            "55 + 45",
+            "60 + 40",
+            "65 + 35"
+          ],
+          1
+        ]
+      ],
+      "clues": [
+        "Quantos números pares há entre 1 e 17?",
+        "Quantos números ímpares há entre 0 e 10?",
+        "Quantas vezes o número 1 aparece entre 0 e 13?",
+        "Que número corresponde à letra I?"
+      ],
+      "code": "8569"
+    },
+    "dificil": {
+      "1": [
+        [
+          "16",
+          [
+            "9 + 7",
+            "6 + 6",
+            "5 + 8",
+            "9 + 3"
+          ],
+          0
+        ],
+        [
+          "13",
+          [
+            "9 + 5",
+            "6 + 8",
+            "5 + 7",
+            "6 + 7"
+          ],
+          3
+        ],
+        [
+          "18",
+          [
+            "9 + 5",
+            "6 + 8",
+            "9 + 9",
+            "8 + 9"
+          ],
+          2
+        ],
+        [
+          "17",
+          [
+            "7 + 9",
+            "4 + 9",
+            "8 + 9",
+            "5 + 9"
+          ],
+          2
+        ],
+        [
+          "14",
+          [
+            "7 + 8",
+            "6 + 9",
+            "5 + 9",
+            "8 + 6"
+          ],
+          3
+        ]
+      ],
+      "2": [
+        [
+          "astronauta",
+          [
+            "C2",
+            "E3",
+            "C2",
+            "E4"
+          ],
+          0,
+          "Se o astronauta andar 3 casas para cima, duas casas para a esquerda e uma casa para baixo, em qual posição ele vai ficar?",
+          "astronaut",
+          "E3"
+        ],
+        [
+          "estrela-alfa",
+          [
+            "A1",
+            "D5",
+            "B2",
+            "C3"
+          ],
+          1,
+          "Qual é a localização da estrela-alfa?",
+          "star",
+          "D5"
+        ],
+        [
+          "cometa",
+          [
+            "A4",
+            "D5",
+            "B4",
+            "C2"
+          ],
+          3,
+          "Onde está o cometa?",
+          "asteroid",
+          "C2"
+        ],
+        [
+          "lua",
+          [
+            "A5",
+            "C4",
+            "D2",
+            "E1"
+          ],
+          0,
+          "Qual é a posição da lua?",
+          "moon",
+          "A5"
+        ],
+        [
+          "sol",
+          [
+            "D1",
+            "E3",
+            "C2",
+            "E4"
+          ],
+          2,
+          "Onde está o sol?",
+          "sun",
+          "C2"
+        ]
+      ],
+      "3": [
+        [
+          "",
+          [
+            "78 + 22",
+            "55 + 55",
+            "45 + 45",
+            "60 + 45"
+          ],
+          0
+        ],
+        [
+          "",
+          [
+            "45 + 50",
+            "60 + 35",
+            "56 + 44",
+            "50 + 45"
+          ],
+          2
+        ],
+        [
+          "",
+          [
+            "78 + 21",
+            "77 + 34",
+            "33 + 77",
+            "59 + 41"
+          ],
+          3
+        ],
+        [
+          "",
+          [
+            "98 + 1",
+            "32 + 38",
+            "85 + 26",
+            "94 + 6"
+          ],
+          3
+        ],
+        [
+          "",
+          [
+            "45 + 55",
+            "55 + 45",
+            "60 + 40",
+            "65 + 35"
+          ],
+          1
+        ]
+      ],
+      "clues": [
+        "Pensei em um número, somei 5 e obtive 13. Qual é esse número?",
+        "Pensei em um número, diminui 3 e obtive 4. Qual é esse número?",
+        "Pensei em um número, multipliquei por 2 e obtive 14. Qual é esse número?",
+        "Pensei em um número, dividi por 2 e obtive 3. Qual é esse número?"
+      ],
+      "code": "8776"
+    }
+  }
+}
